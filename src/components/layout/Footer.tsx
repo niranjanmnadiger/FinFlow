@@ -6,7 +6,7 @@ const LINKS = [
   {
     icon: Github,
     label: 'GitHub',
-    href: 'https://github.com/niranjanmnadiger',
+    href: 'https://github.com/niranjanmnadiger/FinFlow',
     hoverColor: 'hover:text-white hover:bg-slate-700',
   },
   {
